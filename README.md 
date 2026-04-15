@@ -1,0 +1,35 @@
+# Binance Futures Testnet Trading Bot
+
+## About this project
+This is a simple Python-based trading bot built for the Binance Futures Testnet.
+
+The goal of this project is not to build a full trading system, but to demonstrate:
+- how to interact with a real-world API (Binance)
+- how to structure code cleanly
+- how to handle inputs, errors, and logging properly
+
+It supports placing basic BUY/SELL orders using MARKET and LIMIT types.
+
+---
+
+##  Features
+- Place MARKET and LIMIT orders
+- Supports both BUY and SELL sides
+- Simple CLI interface (run from terminal)
+- Input validation to avoid bad requests
+- Logs all activity (requests, responses, errors)
+
+---
+
+## Project Structure
+trading_bot/
+│
+├── bot/
+│   ├── client.py          # connects to Binance Testnet
+│   ├── orders.py          # handles order placement
+│   ├── validators.py      # checks user inputs
+│   ├── logging_config.py  # sets up logging
+│
+├── cli.py                 # entry point (runs the bot)
+├── requirements.txt
+└── README.md
